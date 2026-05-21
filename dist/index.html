@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>畢專第二版</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!--導覽列-->
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="#" class="logo" onclick="switchPage('home-page')">還沒想好要叫什麼</a>
+    
+    <ul class="nav-links">
+      
+      
+      <li class="dropdown">
+        <a href="#" class="dropbtn">教師專區</a>
+        <div class="dropdown-content">
+          <a href="#" onclick="switchPage('teacher-intro')">教學指引簡介</a>
+          <a href="#" onclick="switchPage('teacher-outline')">教保課程大綱對應</a>
+          <a href="#" onclick="switchPage('teacher-download')">學習單下載</a>
+          <a href="#" onclick="switchPage('teacher-doc')">相關學術文獻</a>
+        </div>
+      </li>
+      
+      <li class="dropdown">
+        <a href="#" class="dropbtn">家長專區</a>
+        <div class="dropdown-content">
+          <a href="#" onclick="switchPage('parent-guide')">親子共讀指南</a>
+          <a href="#" onclick="switchPage('parent-skills')">日常溝通小技巧</a>
+          <a href="#" onclick="switchPage('parent-extend')">繪本故事延伸引導</a>
+        </div>
+      </li>
+      
+      <li><a href="#" onclick="switchPage('ebook-page')">數位互動繪本特區</a></li>
+      
+      <li class="dropdown">
+        <a href="#" class="dropbtn">宣導櫥窗</a>
+        <div class="dropdown-content">
+          <a href="#" onclick="switchPage('news-lights')">專欄：身體紅綠燈</a>
+          <a href="#" onclick="switchPage('news-rules')">專欄：五不四要原則</a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</nav>
+<!--首頁-->
+<div id="home-page" class="page-section active">
+  <header class="hero">
+    <h1>我的身體我做主</h1>
+    <p>陪伴孩子學習身體自主權，建立自我保護的第一道防線</p>
+  </header>
+
+  <main class="portal-wrapper">
+    <div class="portal-grid">
+      <div class="portal-card teacher" onclick="switchPage('teacher-intro')">
+        <div class="icon">🍎</div>
+        <h2>教師專區</h2>
+        <p>教保活動課程大綱對應與教學指引</p>
+      </div>
+      <div class="portal-card parent" onclick="switchPage('parent-guide')">
+        <div class="icon">🏠</div>
+        <h2>家長專區</h2>
+        <p>親子共讀指引與身體自主權觀念</p>
+      </div>
+    </div>
+  </main>
+  
+  <section class="home-ebook-section">
+    <div class="container-full">
+      <h3 class="section-title">數位互動繪本特區</h3>
+      
+      <div class="home-ebook-row">
+        
+        <a href="https://heyzine.com/flip-book/c0940274eb.html" target="_blank" class="home-ebook-card">
+          <div class="home-cover-wrap">
+            <div class="home-cover-img" style="background-image: url('https://images.unsplash.com/photo-1516627145497-ae6968895b74?q=80&w=400&auto=format&fit=crop');"></div>
+          </div>
+          <h4>我的身體我做主</h4>
+        </a>
+
+        <a href="https://heyzine.com/flip-book/5c298e4340.html" target="_blank" class="home-ebook-card">
+          <div class="home-cover-wrap">
+            <div class="home-cover-img" style="background-image: url('https://cdn.phototourl.com/free/2026-05-21-db1aea4f-20f5-4998-ab5d-8d7943666532.png');"></div>
+          </div>
+          <h4>當我打開課本</h4>
+        </a>
+
+        <a href="這裡貼上第二章的Heyzine連結" target="_blank" class="home-ebook-card">
+          <div class="home-cover-wrap">
+            <div class="home-cover-img" style="background-image: url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=400&auto=format&fit=crop');"></div>
+          </div>
+          <h4>第二章：勇敢說不</h4>
+        </a>
+
+        <a href="這裡貼上第三章的Heyzine連結" target="_blank" class="home-ebook-card">
+          <div class="home-cover-wrap">
+            <div class="home-cover-img" style="background-image: url('https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=400&auto=format&fit=crop');"></div>
+          </div>
+          <h4>第三章：尋求大人協助</h4>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="news-section">
+    <div class="container">
+      <h3 class="section-title">最新宣導櫥窗</h3>
+      
+      <div class="news-card-v2" onclick="switchPage('news-lights')">
+        <div class="news-img-v2" style="background-image: url('https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?q=80&w=600&auto=format&fit=crop');"></div>
+        <div class="news-content-v2">
+          <h4>認識身體紅綠燈：保護自己的隱私部位</h4>
+          <p>運用繪本故事「 我的身體我做主 」，讓幼兒輕鬆理解身體紅綠燈的概念，明確知道哪些部位是不可侵犯的隱私區域。</p>
+          <span class="more-link-v2">閱讀全文 →</span>
+        </div>
+      </div>
+      
+      <div class="news-card-v2" onclick="switchPage('news-rules')">
+        <div class="news-img-v2" style="background-image: url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=600&auto=format&fit=crop');"></div>
+        <div class="news-content-v2">
+          <h4>五不四要：建立幼兒自我保護的第一道防線</h4>
+          <p>透過日常情境引導幼兒分辨安全的觸摸與不安全的觸摸，教導孩子勇敢說不，並即時向信任的成人求助。</p>
+          <span class="more-link-v2">閱讀全文 →</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<!--教師專區位-->
+<div id="teacher-intro" class="page-section">
+  <div class="full-content-area">
+    <div class="breadcrumb">首頁 / 教師專區 / 教學指引簡介</div>
+    <h1 style="color: #005a3c;">教學指引簡介</h1>
+    <p>歡迎來到教師專區。本數位教材旨在協助第一線教保服務人員，透過故事與互動討論，引導幼兒建立正確的身體自主權觀念。</p>
+  </div>
+</div>
+<div id="teacher-outline" class="page-section">
+  <div class="full-content-area">
+    <div class="breadcrumb">首頁 / 教師專區 / 教保課程大綱對應</div>
+    <h1 style="color: #005a3c;">教保課程大綱對應</h1>
+    <p>這裡可以詳細放上你畢製研究的對應表格，例如「身體動作與健康領域」指標內容...</p>
+  </div>
+</div>
+<div id="teacher-download" class="page-section">
+  <div class="full-content-area">
+    <div class="breadcrumb">首頁 / 教師專區 / 學習單下載</div>
+    <h1 style="color: #005a3c;">學習單下載</h1>
+    <p>提供幼兒園老師直接下載的身體自主權主題學習單 PDF 檔案...</p>
+  </div>
+</div>
+<div id="teacher-doc" class="page-section">
+  <div class="full-content-area">
+    <div class="breadcrumb">首頁 / 教師專區 / 相關學術文獻</div>
+    <h1 style="color: #005a3c;">相關學術文獻</h1>
+    <p>此處展示本互動教材背後參考的國內外兒童性安全教育文獻...</p>
+  </div>
+</div>
+
+<!--家長專區位-->
+<div id="parent-guide" class="page-section">
+  <div class="full-content-area">
+    <div class="breadcrumb">首頁 / 家長專區 / 親子共讀指南</div>
+    <h1 style="color: #005a3c;">親子共讀指南</h1>
+    <p>親愛的家長您好，家庭是孩子學習身體自主權的第一個場所。我們建議您在與孩子一同閱讀互動電子書時，維持輕鬆自然的態度。</p>
+  </div>
+</div>
+<div id="parent-skills" class="page-section">
+  <div class="full-content-area">
+    <div class="breadcrumb">首頁 / 家長專區 / 日常溝通小技巧</div>
+    <h1 style="color: #005a3c;">日常溝通小技巧</h1>
+    <p>如何跟幼兒討論隱私部位？這裡提供家長最實用的日常對話公式與切入點...</p>
+  </div>
+</div>
+<div id="parent-extend" class="page-section">
+  <div class="full-content-area">
+    <div class="breadcrumb">首頁 / 家長專區 / 繪本故事延伸引導</div>
+    <h1 style="color: #005a3c;">繪本故事延伸引導</h1>
+    <p>看完邱邱與糖糖的故事後，家長可以用什麼小遊戲來加深孩子的身體安全觀念？</p>
+  </div>
+</div>
+
+ <!--數位互動繪本特區-->
+<div id="ebook-page" class="page-section">
+  <div class="full-content-area">
+    <div class="breadcrumb">首頁 / 數位互動繪本特區 </div>
+    <h1 style="color: #005a3c;">數位互動繪本特區</h1>
+    <p style="margin-bottom: 25px; color: #666;">請點擊下方您想閱讀的互動繪本章節，開啟全新製作的身體安全教育探索之旅：</p>
+ 
+    <div class="ebook-shelf-grid">
+      <a href="https://heyzine.com/flip-book/c0940274eb.html" target="_blank" class="ebook-item-link">
+      <div class="ebook-item-card">
+        <div class="ebook-cover-img" style="background-image: url('https://images.unsplash.com/photo-1516627145497-ae6968895b74?q=80&w=400&auto=format&fit=crop');"><span class="ebook-badge">熱門</span></div>
+        <div class="ebook-item-info">
+          <h3>我的身體我做主</h3>
+          <p>主角球球與糖糖的完整身體自主權故事與互動闖關。</p>
+          
+        </div>
+      </div>
+        </a>
+      
+      <div class="ebook-item-card">
+        <a href="https://heyzine.com/flip-book/5c298e4340.html" target="_blank" class="ebook-item-link">
+        <div class="ebook-cover-img" style="background-image: url('https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?q=80&w=400&auto=format&fit=crop');"></div>
+        <div class="ebook-item-info">
+          <h3>當我打開課本</h3>
+          <p>這是我大一視傳課做的東西，隨便放一下</p>
+        </div>
+        </a>
+      </div>
+      
+      <div class="ebook-item-card">
+        <a href="https://heyzine.com/flip-book/c0940274eb.html" target="_blank" class="ebook-item-link">
+        <div class="ebook-cover-img" style="background-image: url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=400&auto=format&fit=crop');"></div>
+        <div class="ebook-item-info">
+          <h3>第二章：勇敢說不</h3>
+          <p>日常情境模擬演練，引導幼兒遇到不舒服的觸摸時勇敢拒絕。</p>
+        </div>
+          </a>
+      </div>
+      <div class="ebook-item-card">
+        <a href="https://heyzine.com/flip-book/c0940274eb.html" target="_blank" class="ebook-item-link">
+        <div class="ebook-cover-img" style="background-image: url('https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=400&auto=format&fit=crop');"></div>
+        <div class="ebook-item-info">
+          <h3>第三章：尋求大人協助</h3>
+          <p>教導幼兒分辨「好的秘密」與「壞秘密」，並勇敢告訴信任的師長。</p>
+        </div>
+          </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div id="news-lights" class="page-section">
+  <div class="full-content-area">
+    <div class="breadcrumb">首頁 / 宣導櫥窗 / 身體紅綠燈</div>
+    <h1 style="color: #005a3c;">認識身體紅綠燈</h1>
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 15px; color: #333;">保護自己的隱私部位</p>
+    <p>運用繪本故事「 我的身體我做主 」，讓幼兒輕鬆理解身體紅綠燈的概念，明確知道哪些部位是不可侵犯的隱私區域。</p>
+  </div>
+</div>
+<div id="news-rules" class="page-section">
+  <div class="full-content-area">
+    <div class="breadcrumb">首頁 / 宣導櫥窗 / 五不四要原則</div>
+    <h1 style="color: #005a3c;">五不四要原則</h1>
+    <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 15px; color: #333;">建立幼兒自我保護的第一道防線</p>
+    <p>透過日常情境引導幼兒分辨安全的觸摸與不安全的觸摸，教導孩子勇敢說不，並即時向信任的成人求助。</p>
+  </div>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>

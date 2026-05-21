@@ -1,0 +1,142 @@
+/* --- 基礎全域設定 --- */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: "Microsoft JhengHei", sans-serif; }
+body { background-color: #f4f4f4; color: #333; padding-top: 70px; }
+
+/* --- 頁面切換控制 --- */
+.page-section { display: none; }
+.page-section.active { display: block; }
+
+/* --- 導覽列 Navbar --- */
+.navbar {
+  background-color: #005a3c; height: 70px; display: flex; justify-content: center;
+  position: fixed; top: 0; width: 100%; z-index: 9999; box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.nav-container { width: 90%; max-width: 1100px; display: flex; justify-content: space-between; align-items: center; }
+.logo { color: white; font-size: 22px; font-weight: 900; letter-spacing: 2px; text-decoration: none; cursor: pointer; }
+.nav-links { display: flex; list-style: none; align-items: center; height: 100%; }
+.nav-links > li { position: relative; height: 70px; display: flex; align-items: center; }
+.nav-links a { color: white; text-decoration: none; padding: 0 18px; font-weight: bold; transition: 0.3s; height: 100%; display: flex; align-items: center; }
+.nav-links a:hover, .dropdown:hover .dropbtn { color: #ffca28; background-color: rgba(255,255,255,0.08); }
+
+/* --- 下拉選單核心設定 --- */
+.dropdown-content {
+  display: none; position: absolute; top: 70px; left: 0;
+  background-color: white; min-width: 220px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.15); border-radius: 0 0 8px 8px; overflow: hidden; z-index: 10000;
+}
+.dropdown-content a {
+  color: #333 !important; padding: 14px 20px; text-decoration: none; display: block; height: auto;
+  border-bottom: 1px solid #f0f0f0; font-size: 0.95rem;
+}
+.dropdown-content a:hover { background-color: #f5f5f5; color: #005a3c !important; }
+.dropdown:hover .dropdown-content { display: block; }
+
+/* --- 滿版內容區 --- */
+.full-content-area {
+  max-width: 1100px; margin: 40px auto; background: white; padding: 45px; border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05); min-height: 500px;
+}
+.full-content-area h1 { color: #333; border-bottom: 2px solid #eee; padding-bottom: 15px; margin-bottom: 20px; font-size: 1.8rem; font-weight: bold; }
+.full-content-area p { line-height: 1.9; color: #555; font-size: 1.05rem; }
+.breadcrumb { font-size: 0.85rem; color: #888; margin-bottom: 10px; }
+
+/* --- 首頁元件：Hero Banner --- */
+.hero {
+  background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1516627145497-ae6968895b74?q=80&w=2070&auto=format&fit=crop');
+  background-size: cover; background-position: center; height: 50vh; min-height: 350px;
+  display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: white; padding: 0 20px;
+}
+.hero h1 { font-size: 3rem; font-weight: 900; margin-bottom: 15px; letter-spacing: 3px; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+.hero p { font-size: 1.2rem; max-width: 600px; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); }
+
+/* --- 首頁元件：專區方塊 --- */
+.portal-wrapper { max-width: 1000px; margin: -50px auto 20px; padding: 0 20px; position: relative; z-index: 10; }
+.portal-grid { display: flex; gap: 30px; }
+.portal-card {
+  flex: 1; background: white; padding: 40px 20px; border-radius: 12px; text-align: center; box-shadow: 0 8px 25px rgba(0,0,0,0.1); cursor: pointer; transition: 0.3s ease; border-top: 8px solid #005a3c;
+}
+.portal-card:hover { transform: translateY(-10px); box-shadow: 0 12px 30px rgba(0,0,0,0.15); }
+.teacher { border-top-color: #2196F3; }
+.parent { border-top-color: #E91E63; }
+.icon { font-size: 3.5rem; margin-bottom: 15px; }
+
+/* --- 🌟 完美排版：首頁全新「橫向多繪本特區」樣式 --- */
+.home-ebook-section { padding: 40px 0 20px; }
+.container-full { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+
+.home-ebook-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 15px;
+}
+.home-ebook-card {
+  flex: 1;
+  background: white;
+  border-radius: 14px;
+  padding: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s ease;
+  border: 1px solid #f0f0f0;
+}
+.home-ebook-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(230, 126, 34, 0.15);
+  border-color: #ffe0b2;
+}
+.home-cover-wrap {
+  width: 100%;
+  padding-top: 56.25%; /* 完美 16:9 照片比例 */
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+.home-cover-img {
+  position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+  background-size: cover; background-position: center;
+  transition: 0.4s ease;
+}
+.home-ebook-card:hover .home-cover-img {
+  transform: scale(1.05); /* 放大滑入動效 */
+}
+.home-ebook-card h4 {
+  font-size: 0.95rem; color: #2c3e50; font-weight: bold;
+  line-height: 1.4; padding: 4px 0 6px; transition: 0.2s;
+}
+.home-ebook-card:hover h4 { color: #d35400; }
+
+/* --- 首頁宣導櫥窗卡片樣式（完全對齊 image_e6adcc.jpg） --- */
+.news-section { padding: 30px 0 60px; }
+.container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+.section-title { font-size: 1.8rem; color: #005a3c; text-align: center; margin-bottom: 35px; position: relative; font-weight: bold; }
+.section-title::after { content: ''; display: block; width: 40px; height: 3px; background: #ffca28; margin: 10px auto 0; }
+
+.news-card-v2 { display: flex; background: white; border-radius: 16px; overflow: hidden; margin-bottom: 30px; box-shadow: 0 5px 15px rgba(0,0,0,0.06); cursor: pointer; transition: 0.3s ease; }
+.news-card-v2:hover { transform: translateY(-5px); box-shadow: 0 8px 25px rgba(0,0,0,0.12); }
+.news-img-v2 { width: 38%; background-size: cover; background-position: center; min-height: 220px; }
+.news-content-v2 { width: 62%; padding: 30px; display: flex; flex-direction: column; justify-content: center; }
+.news-content-v2 h4 { font-size: 1.35rem; color: #005a3c; margin-bottom: 12px; font-weight: bold; }
+.news-content-v2 p { color: #666; line-height: 1.6; margin-bottom: 15px; font-size: 0.98rem; }
+.more-link-v2 { color: #005a3c; font-weight: bold; text-decoration: none; font-size: 0.95rem; }
+
+/* --- 電子書專區 2x2 質感內頁網格排版 --- */
+.ebook-shelf-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; margin-top: 15px; }
+.ebook-item-card { background: #fdfdfd; border: 1px solid #eef2f5; border-radius: 12px; overflow: hidden; box-shadow: 0 3px 10px rgba(0,0,0,0.03); transition: 0.3s ease; display: flex; flex-direction: column; }
+.ebook-item-card:hover { transform: translateY(-5px); box-shadow: 0 6px 20px rgba(211, 84, 0, 0.1); border-color: #ffe0b2; }
+.ebook-cover-img { height: 180px; background-size: cover; background-position: center; position: relative; }
+.ebook-badge { position: absolute; top: 12px; left: 12px; background: #e74c3c; color: white; font-size: 0.75rem; padding: 4px 10px; border-radius: 20px; font-weight: bold; }
+.ebook-item-info { padding: 20px; flex-grow: 1; display: flex; flex-direction: column; }
+.ebook-item-info h3 { font-size: 1.2rem; color: #333; margin-bottom: 8px; font-weight: bold; }
+.ebook-item-info p { font-size: 0.9rem; color: #777; line-height: 1.5; margin-bottom: 15px; flex-grow: 1; }
+.ebook-item-link { color: #d35400; text-decoration: none; font-weight: bold; font-size: 0.9rem; transition: 0.2s; }
+
+/* 手機版響應式 */
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .home-ebook-row { flex-direction: column; gap: 20px; }
+  .portal-grid, .news-card-v2, .ebook-shelf-grid { grid-template-columns: 1fr; flex-direction: column; }
+  .news-img-v2, .news-content-v2 { width: 100%; }
+}
